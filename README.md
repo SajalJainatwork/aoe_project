@@ -18,33 +18,35 @@ The Age of Empires 2 (aoe2) project dashboard provides a comprehensive summary v
 
 ### High level view
 
-<img src="./README_resources/aoe2project_data_pipeline.PNG" alt="Data Pipeline" width="1200"/>
+<img width="542" height="226" alt="aoe1" src="https://github.com/user-attachments/assets/140fd1a5-dfbf-4dfb-b933-bbc3ea95e2e5" />
 
 ### Pipeline DAG - project all
 
-<img src="./README_resources/project_all_dag.PNG" alt="Airflow project DAG" width="1200"/>
+<img width="589" height="263" alt="aoe2" src="https://github.com/user-attachments/assets/5524e114-b742-4ad5-a7d9-041be736161c" />
 
 ### Pipeline DAG - dbt models
 
-<img src="./README_resources/dbt_dag_airflow.PNG" alt="Airflow dbt DAG" width="1200"/>
+<img width="659" height="312" alt="aoe3" src="https://github.com/user-attachments/assets/0ec2dead-e82c-4323-b58d-465bcd635e4e" />
 
 ### Dimensional Model
 
-<img src="./README_resources/db_diagram_aoe_model.PNG" alt="Dimensional Model" width="1200"/>
+<img width="554" height="351" alt="aoe4" src="https://github.com/user-attachments/assets/3f3ddc0a-ce87-4aad-921b-76211b241584" />
 
 ## 4. Dashboard Example
 
 ### Leaderboard
 
-<img src="./README_resources/aoe_leaderboard.PNG" alt="Player Leaderboard" width="1200"/>
+<img width="995" height="564" alt="aoe5" src="https://github.com/user-attachments/assets/ea2497cb-ed5e-4eb9-8031-f4c04be63c5f" />
 
 ### Counter-Civ picker
 
-<img src="./README_resources/aoe_counter_pick.PNG" alt="Civ Counter Picker" width="1200"/>
+<img width="997" height="564" alt="aoe6" src="https://github.com/user-attachments/assets/d4558fc1-5619-4193-b599-4085de3e0e0e" />
+
 
 ### Civ Performance over time
 
-<img src="./README_resources/aoe_civ_performance.PNG" alt="Civ Performance" width="1200"/>
+<img width="993" height="562" alt="aoe7" src="https://github.com/user-attachments/assets/d158145b-dd4a-491a-a8df-40fe08d154d0" />
+
 
 ## 5. Tools
 
